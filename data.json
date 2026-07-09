@@ -27,6 +27,7 @@
     { "source": "IL&FS",        "target": "Tata",          "amount": 600  },
     { "source": "DHFL",         "target": "Vedanta",       "amount": 800  },
     { "source": "DHFL",         "target": "Adani",         "amount": 700  },
+    { "source": "DHFL",         "target": "SBI",           "amount": 500  },
     { "source": "Yes Bank",     "target": "Reliance",      "amount": 2000 },
     { "source": "Yes Bank",     "target": "Adani",         "amount": 1500 },
     { "source": "Yes Bank",     "target": "DHFL",          "amount": 1000 },
@@ -50,8 +51,10 @@
     { "source": "Bajaj Finance","target": "Tata",          "amount": 1500 },
     { "source": "Bajaj Finance","target": "Vedanta",       "amount": 500  },
     { "source": "Reliance",     "target": "Bajaj Finance", "amount": 1000 },
+    { "source": "Reliance",     "target": "Yes Bank",      "amount": 800  },
     { "source": "Tata",         "target": "Vedanta",       "amount": 700  },
     { "source": "Adani",        "target": "Indiabulls",    "amount": 600  },
-    { "source": "Indiabulls",   "target": "Vedanta",       "amount": 400  }
+    { "source": "Indiabulls",   "target": "Vedanta",       "amount": 400  },
+    { "source": "Indiabulls",   "target": "HDFC",          "amount": 400  }
   ]
 }
